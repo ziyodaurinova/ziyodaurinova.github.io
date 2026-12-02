@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ziyoda Orinova — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Ziyoda Orinova</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section id="about" class="hero">
+      <p class="eyebrow">Web Mastering · Portfolio</p>
+      <h1>Hi, I'm Ziyoda Orinova</h1>
+      <p class="lead">
+        I design and build clean, responsive websites using HTML, CSS, and JavaScript.
+        Explore my projects below, filter them by skill, or send me a message.
+      </p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading">Projects</h2>
+        <p id="project-counter" class="muted" aria-live="polite"></p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter projects by tag">
+          <button type="button" data-tag="all" class="active">All</button>
+          <button type="button" data-tag="html">HTML</button>
+          <button type="button" data-tag="css">CSS</button>
+          <button type="button" data-tag="js">JS</button>
+        </div>
+
+        <div class="controls">
+          <input id="search-input" type="search" placeholder="Search projects..." aria-label="Search projects by title">
+          <button id="sort-btn" type="button" aria-pressed="false">Sort A–Z</button>
+        </div>
+      </div>
+
+      <div class="cards"></div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact me</h2>
+      <p class="muted">Have a question or want to collaborate? Send me a message.</p>
+
+      <form id="contact-form" method="POST" action="https://formspree.io/f/YOUR_ID">
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Write at least 10 characters..." required></textarea>
+        <div class="form-meta">
+          <span id="message-counter" class="muted">0 / 500</span>
+        </div>
+
+        <button type="submit">Send</button>
+        <p id="form-note" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2026 Ziyoda Orinova · Web Mastering Lesson 3</p>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Back to top" hidden>↑ Top</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

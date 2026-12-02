@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Guestbook Web App preview">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#6d4aff"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g4)"/>
+  <rect x="72" y="56" width="496" height="80" rx="14" fill="#fff" fill-opacity="0.92"/>
+  <rect x="72" y="152" width="496" height="80" rx="14" fill="#fff" fill-opacity="0.82"/>
+  <rect x="96" y="80" width="220" height="14" rx="7" fill="#6d4aff"/>
+  <rect x="96" y="106" width="380" height="12" rx="6" fill="#94a3b8"/>
+  <rect x="96" y="176" width="180" height="14" rx="7" fill="#3b82f6"/>
+  <rect x="96" y="202" width="340" height="12" rx="6" fill="#94a3b8"/>
+  <text x="72" y="294" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#ffffff">JS · Guestbook Full-Stack</text>
+</svg>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Menu &amp; Grid Layout</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #faf7ff; color: #1d2433; }
+    main { max-width: 780px; margin: 40px auto; padding: 0 20px; }
+    h1 { color: #6d4aff; }
+    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .item { background: #fff; padding: 18px; border-radius: 12px; border: 1px solid #e5dcfb; }
+    .price { font-weight: 700; color: #6d4aff; }
+    a.back { display: inline-block; margin-top: 24px; color: #6d4aff; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sunrise Café Menu</h1>
+    <div class="menu">
+      <div class="item"><h3>Espresso</h3><p>Rich single shot</p><span class="price">$2.50</span></div>
+      <div class="item"><h3>Cappuccino</h3><p>Steamed milk &amp; foam</p><span class="price">$3.50</span></div>
+      <div class="item"><h3>Matcha Latte</h3><p>Ceremonial green tea</p><span class="price">$4.00</span></div>
+    </div>
+    <a class="back" href="../index.html#projects">← Back to Portfolio</a>
+  </main>
+</body>
+</html>

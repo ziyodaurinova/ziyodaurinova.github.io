@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio — Dark Mode Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 40px 20px; background: #f8fafc; color: #0f172a; transition: 0.2s; }
+    body.dark { background: #0f172a; color: #f8fafc; }
+    main { max-width: 640px; margin: 0 auto; }
+    button { padding: 10px 16px; border-radius: 8px; border: 0; background: #0e7c7b; color: #fff; font: inherit; cursor: pointer; }
+    a.back { display: inline-block; margin-top: 24px; color: #14b8a6; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lesson 2: Dark Mode Demo</h1>
+    <p>Click the button below to test <code>localStorage</code> theme persistence.</p>
+    <button id="toggle" type="button">Toggle Dark Mode</button>
+    <br>
+    <a class="back" href="../index.html#projects">← Back to Portfolio</a>
+  </main>
+  <script>
+    const btn = document.querySelector('#toggle');
+    if (localStorage.getItem('demoTheme') === 'dark') document.body.classList.add('dark');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      localStorage.setItem('demoTheme', document.body.classList.contains('dark') ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>
